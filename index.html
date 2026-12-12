@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caver</title>
+    <style>
+        body {
+            background-color: #FFF1C1;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 2px solid #e0d29d;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .beaver-tail {
+            width: 50px;
+            height: 30px;
+            background-color: #8B5A2B;
+            border-radius: 50% / 30%;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: #5a3d1c;
+        }
+
+        .button-container {
+            display: flex;
+            gap: 10px;
+        }
+
+        .nav-button {
+            background-color: #ffe499;
+            border: 2px solid #d4b56a;
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            color: #5a3d1c;
+        }
+
+        .nav-button:hover {
+            background-color: #f7d579;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Hide all sections by default */
+        .content-section {
+            display: none;
+            background-color: #fffaf0;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Show only the active section */
+        .content-section.active {
+            display: block;
+        }
+
+        h2,
+        h3 {
+            color: #5a3d1c;
+        }
+
+        .cat-beaver-img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 15px 0;
+            border: 2px solid #d4b56a;
+        }
+
+        .mode-btn {
+            background-color: white;
+            border: 2px solid #d4a373;
+            padding: 10px 15px;
+            margin: 5px;
+            cursor: pointer;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .mode-btn.active {
+            background-color: #bc6c25;
+            /* brownish-yellow */
+            color: white;
+        }
+
+        .hidden-text {
+            display: none;
+            /* Hides the text initially */
+            margin-top: 10px;
+            padding: 15px;
+            background-color: #fdf0d5;
+            border-radius: 8px;
+            border: 1px solid #d4a373;
+        }
+
+        .hidden-text.show {
+            display: block;
+            /* Shows the text when active */
+        }
+
+        .learn-btn {
+            background-color: white;
+            border: 2px solid #d4a373;
+            padding: 8px 16px;
+            margin-top: 10px;
+            cursor: pointer;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caver</title>
+
+    <!-- Place the font link here -->
+    <link href="https://fonts.googleapis.com/css2?family=Elsie:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Elsie', serif;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-area">
+            <div class="beaver-tail"></div>
+            <h1>Caver</h1>
+        </div>
+
+        <div class="button-container">
+            <button class="nav-button" onclick="showSection('your-beaver')">Your beaver</button>
+            <button class="nav-button" onclick="showSection('system')">System</button>
+            <button class="nav-button" onclick="showSection('affinity')">Affinity</button>
+            <button class="nav-button" onclick="showSection('contact')">Contact</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Your Beaver Section (Starts Hidden) -->
+        <section id="your-beaver" class="content-section">
+            <h2>Caver</h2>
+
+            <img src="image_3b01e8.jpg" alt="Cat Beaver illustration" class="cat-beaver-img">
+
+            <p>A cat beaver, often known as Caver, is a new species of a beaver and a cat. It differs in many ways like
+                sound, activities, tendencies, and more.</p>
+
+            <h3>Sound</h3>
+            <p>This highly domestic creature produces a meow, sometimes accompanied by a “beaver”. Its voice is usually
+                cute and soft, but you may change the tone in MusiCaver (shown in the systems section). Caver tends to
+                groan or whimper when upset and laugh or jabber lively when happy. It is also rather musical, and may
+                sing along when you play a song it knows.</p>
+
+            <h3>Food</h3>
+            <p>This beaver is able to feed itself but does have some especially liked foods. For reasons of the genes it
+                received, the beaver likes both wood and milk, especially in a smoothie with a ratio of 1:2. Some of its
+                favorite recipes are listed below:</p>
+
+            <ol>
+                <li>
+                    <strong>Maple-Glazed Salmon Bark Bites</strong>
+                    <ul>
+                        <li>Ingredients: 2 strips of crunchy oak bark, 1 filet of fresh salmon, and a drizzle of sweet
+                            tree sap.</li>
+                        <li>Steps: Press the salmon into the grooves of the oak bark, drizzle the tree sap over the top,
+                            and let it sun-bake on a flat river rock for ten minutes until warm and crispy.</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Cattail & Catnip Dam Salad</strong>
+                    <ul>
+                        <li>Ingredients: 3 crunchy water lily stems, a handful of fresh river grass, and 1 pinch of wild
+                            catnip.</li>
+                        <li>Steps: Chop the lily stems into bite-sized logs, toss the stems and river grass together in
+                            a hollowed-out gourd, and sprinkle the catnip on top.</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Tuna & Twig Sushi Rolls</strong>
+                    <ul>
+                        <li>Ingredients: 4 thin willow twigs, 1 scoop of mashed tuna, and 1 wide river leaf.</li>
+                        <li>Steps: Lay the river leaf flat on the ground, spread the tuna across the leaf and place the
+                            willow twigs in the center, then roll it up tightly and slice it into little logs with a
+                            sharp claw.</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Birch Bark & Minnow Tacos</strong>
+                    <ul>
+                        <li>Ingredients: 1 curved piece of peeling birch bark, 4 tiny minnows, and shredded pond moss.
+                        </li>
+                        <li>Steps: Use the curved birch bark as a crunchy taco shell, tuck the minnows inside, and top
+                            with the pond moss.</li>
+                    </ul>
+                </li>
+            </ol>
+
+            <h3>Structure</h3>
+            <p>Your beaver mainly uses the features of a beaver, though some feline features are also adopted. Its flat
+                tail is used for swimming and for balance. It can reorient itself no matter how you throw or twist it,
+                both in air and in water. These features are similar to your average cat, but the unusual genes resulted
+                in some extraterrestrial abilities. It is able to fly, paws and tail extended. When it is very dejected
+                or depressed, it has a tendency to do a peculiar pose in which it loafs with its big tail slapping the
+                ground, sometimes rolling around. When it is elated, it jumps around actively for up to 10 minutes. All
+                other properties stay the same.</p>
+        </section>
+
+        <!-- System Section -->a
+        <section id="system" class="content-section">
+            <h2>System</h2>
+            <p>Configure and get to know about your 🐾 Caver's systems here.</p>
+            <div class="mode-buttons">
+                <button class="mode-btn" data-mode="normal">Normal</button>
+                <button class="mode-btn" data-mode="caverwork">Caverwork</button>
+                <button class="mode-btn" data-mode="musicaver">MusiCaver</button>
+                <button class="mode-btn" data-mode="calvurator">Calvurator</button>
+                <button class="mode-btn" data-mode="entercaving">Entercaving</button>
+            </div>
+            <button id="learn-more-btn" class="learn-btn">Learn More</button>
+            <!-- Hidden Text Box with your exact descriptions -->
+            <div id="learn-more-content" class="hidden-text">
+                <p><strong>Caverwork</strong><br>
+                    Most perfect for working heavily, this mode of beaver will make the beaver diligent and strong. This
+                    will limit the beavers' interaction , intelligence, and cuteness.</p>
+
+                <p><strong>MusiCaver</strong><br>
+                    If you have any songs you want to play without a phone or airpods, you can store songs in the
+                    beaver’s limited memory. When you want to hear a song, simply turn on beaver mode, say the song, and
+                    even play the song along with it. This will limit the beavers' diligence and it might dance along.
+                </p>
+
+                <p><strong>Calvurator</strong><br>
+                    If you want to quickly solve a problem, no matter math, history, or science, turn on this mode to
+                    increase your beaver’s intelligence and it will answer most problems. This will limit its cuteness
+                    and energy. It also tends to run around if the problem is mind-spinning.</p>
+
+                <p><strong>Entercaving</strong><br>
+                    If you are bored or sad on a rainy day, this beaver mode will instantly cheer you up with dances,
+                    jokes, and stories. This will limit its intelligence and cuteness</p>
+            </div>
+        </section>
+
+        <!-- Affinity Section -->
+        <section id="affinity" class="content-section">
+            <h2>Affinity</h2>
+            <p>Track your bond level, daily interactions,and your caver's happiness level.</p>
+            <div class="slider-group">
+                <label for="happiness">Happiness 🐾:</label>
+                <input type="range" id="happiness" min="0" max="100" value="50">
+            </div>
+            <div class="slider-group">
+                <label for="interaction">Interaction 🤝:</label>
+                <input type="range" id="interaction" min="0" max="100" value="50">
+            </div>
+            <div class="slider-group">
+                <label for="bond">Bond ❤️:</label>
+                <input type="range" id="bond" min="0" max="100" value="50">
+            </div>
+        </section>
+        <!-- Contact Section -->
+        <section id="contact" class="content-section">
+            <h2>Contact</h2>
+            <p>Share feedback and opinions about your 🐾 caver experience.</p>
+            <p>You can also connect with your caver directly using <a
+                    href="https://chat.google.com/u/0/app/chat/AAQAF96Pv0A" target="_blank">Google Chat</a>.</p>
+        </section>
+    </main>
+
+    <script>
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('.content-section');
+            sections.forEach(sec => sec.classList.remove('active'));
+
+            const target = document.getElementById(sectionId);
+            if (target) {
+                target.classList.add('active');
+            }
+        }
+        // 1. List the IDs of your sliders
+        const sliderIds = ['happiness', 'interaction', 'bond'];
+
+        // 2. Load saved values when the page loads
+        sliderIds.forEach(id => {
+            const slider = document.getElementById(id);
+            const savedValue = localStorage.getItem(id);
+            if (savedValue !== null) {
+                slider.value = savedValue;
+            }
+
+            // 3. Save the value to localStorage whenever the slider moves
+            slider.addEventListener('input', (e) => {
+                localStorage.setItem(id, e.target.value);
+            });
+        });
+        const buttons = document.querySelectorAll('.mode-btn');
+
+        // Load saved mode when page opens
+        const savedMode = localStorage.getItem('activeBeaverMode');
+        if (savedMode) {
+            buttons.forEach(btn => {
+                if (btn.dataset.mode === savedMode) {
+                    btn.classList.add('active');
+                }
+            });
+        }
+
+        buttons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const isActive = btn.classList.contains('active');
+
+                // Reset all buttons
+                buttons.forEach(b => b.classList.remove('active'));
+
+                if (!isActive) {
+                    // Turn on clicked button and save
+                    btn.classList.add('active');
+                    localStorage.setItem('activeBeaverMode', btn.dataset.mode);
+                } else {
+                    // Turn off if clicked again and clear storage
+                    localStorage.removeItem('activeBeaverMode');
+                }
+            });
+        });
+        const learnMoreBtn = document.getElementById('learn-more-btn');
+        const learnMoreContent = document.getElementById('learn-more-content');
+
+        learnMoreBtn.addEventListener('click', () => {
+            learnMoreContent.classList.toggle('show');
+
+            // Optional: Change button text depending on state
+            if (learnMoreContent.classList.contains('show')) {
+                learnMoreBtn.textContent = 'Show Less';
+            } else {
+                learnMoreBtn.textContent = 'Learn More';
+            }
+        });
+    </script>
+
+</body>
+
+</html>
